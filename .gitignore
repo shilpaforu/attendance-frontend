@@ -12,7 +12,7 @@ dist
 dist-ssr
 *.local
 .env
-PROJECT_DETAILS.md
+
 
 # Editor directories and files
 .vscode/*
@@ -24,4 +24,5 @@ PROJECT_DETAILS.md
 *.njsproj
 *.sln
 *.sw?
+PROJECT_DETAILS.md
 

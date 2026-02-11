@@ -23,16 +23,23 @@ const handleLogin = async () => {
   loading.value = false;
 
   if (success) {
-    router.push('/');
+    router.push('/dashboard');
   } else {
     error.value = 'Invalid email or password';
   }
 };
+
+const goBack = () => {
+  router.push('/');
+};
 </script>
 
 <template>
-  <div class="min-h-screen flex items-center justify-center bg-gradient-to-br from-orange-100 via-yellow-200 to-red-100 px-4">
-    <div class="bg-white/95 backdrop-blur-md p-10 rounded-3xl shadow-2xl w-full max-w-md border-2 border-white/30">
+  <div class="min-h-screen flex items-center justify-center bg-gradient-to-br from-orange-100 via-yellow-200 to-red-100 px-4 relative">
+        <router-link to="/" class="absolute top-4 right-4 text-blue-600 hover:underline">
+          ← Back to Home
+        </router-link>
+    <div id="login-card" class="bg-white/95 backdrop-blur-md p-10 rounded-3xl shadow-2xl w-full max-w-md border-2 border-white/30">
       <div class="text-center mb-8">
         <div class="inline-flex items-center justify-center w-12 h-12 bg-gradient-to-br from-orange-100 to-yellow-200 rounded-2xl mb-4 shadow-md">
           <svg class="w-8 h-8 text-black" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -86,6 +93,7 @@ const handleLogin = async () => {
             <path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM8.707 7.293a1 1 0 00-1.414 1.414L8.586 10l-1.293 1.293a1 1 0 101.414 1.414L10 11.414l1.293 1.293a1 1 0 001.414-1.414L11.414 10l1.293-1.293a1 1 0 00-1.414-1.414L10 8.586 8.707 7.293z" clip-rule="evenodd" />
           </svg>
           <span class="font-medium">{{ error }}</span>
+
         </div>
       </form>
     </div>

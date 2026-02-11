@@ -36,4 +36,7 @@ attendance-frontend/
 - ✅ Login page designed
 - ✅ Auth store working
 - ✅ Pushed to GitHub
-- ⏳ Next: Router setup, Dashboard UI, Logout button
+- ✅ Router setup with auth guards
+- ✅ Home page with login redirect
+- ✅ Dashboard page (basic)
+- ⏳ Next: Dashboard UI, Attendance/Leaves/Payslips routes
