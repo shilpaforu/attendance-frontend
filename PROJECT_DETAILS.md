@@ -3,63 +3,37 @@
 ## Tech Stack
 - Frontend: Vue 3 + TypeScript + Pinia + Tailwind CSS 4
 - Backend: FastAPI + Python + SQLAlchemy
+- Database: PostgreSQL on Docker (container: attendance_db)
 
-## Database
-- PostgreSQL running on Docker
-- Start command: `docker start <container_name>`
+## Commands (in order)
+1. Database: `docker start attendance_db`
+2. Backend: `cd attendance-backend && uvicorn app.main:app --reload`
+3. Frontend: `cd attendance-frontend && npm run dev`
 
-## Commands
-- Database: `docker start <container_name>` or `docker-compose up -d`
-- Backend: `uvicorn app.main:app --reload`
-- Frontend: `npm run dev`
+## GitHub Repos
+- https://github.com/YOUR_USERNAME/attendance-management
 
 ## Project Structure
-```
 attendance-backend/
 ├── app/
 │   ├── main.py
 │   ├── database.py
-│   └── routes/
-│       ├── auth.py
-│       ├── users.py
-│       ├── attendance.py
-│       ├── leaves.py
-│       └── payslips.py
+│   └── routes/ (auth, users, attendance, leaves, payslips)
 
 attendance-frontend/
 ├── src/
 │   ├── stores/auth.ts
 │   ├── services/api.ts
-│   ├── views/
-│   └── router/
-```
+│   └── views/
 
-## Commands
-- Backend: `uvicorn app.main:app --reload`
-- Frontend: `npm run dev`
-
-## API Endpoints
-- POST /api/auth/login (form data: username, password)
-- GET /api/users/me
-- GET /api/attendance
-- GET /api/leaves
+## API Notes
+- Login uses form data (not JSON)
+- OAuth2 expects 'username' field, not 'email'
 
 ## Current Status
 - ✅ Backend API complete
+- ✅ Database on Docker
 - ✅ Login page designed
 - ✅ Auth store working
-- ⏳ Need: Router setup, Dashboard UI, Logout button
-
-## Last Session Notes
-- Fixed 422 error by changing login to send form data instead of JSON
-- OAuth2 expects 'username' field, not 'email'
-# 1. Start database
-docker start attendance_db
-
-# 2. Start backend
-cd attendance-backend
-uvicorn app.main:app --reload
-
-# 3. Start frontend
-cd attendance-frontend
-npm run dev
+- ✅ Pushed to GitHub
+- ⏳ Next: Router setup, Dashboard UI, Logout button
