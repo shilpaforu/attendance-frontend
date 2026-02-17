@@ -39,4 +39,32 @@ attendance-frontend/
 - ✅ Router setup with auth guards
 - ✅ Home page with login redirect
 - ✅ Dashboard page (basic)
-- ⏳ Next: Dashboard UI, Attendance/Leaves/Payslips routes
+- ✅ Button component (src/components/ui/Button.vue)
+- ⏳ Next: TextInput, PasswordInput, Select, Alert components
+
+## Primary Colors:
+  - Orange: #ea580c (orange-600)
+  - Yellow: #eab308 (yellow-500)
+  - Red accent: #dc2626 (red-500)
+
+Backgrounds:
+  - Page: gradient from-orange-100 via-yellow-200 to-red-100
+  - Input bg: gradient from-orange-50 to-red-50
+  - Card: white/95 with backdrop-blur
+
+Borders:
+  - Default: border-orange-200
+  - Focus: border-yellow-400
+
+Text:
+  - Label: text-orange-700
+  - Input: text-orange-900
+  - Subtle: text-orange-600/70
+
+Focus Ring:
+  - ring-yellow-500
+
+Radius:
+  - Inputs: rounded-xl (12px)
+  - Cards: rounded-3xl (24px)
+  - Buttons: rounded-xl (12px)
