@@ -1,3 +1,15 @@
+
+<script setup>
+import { useRouter } from 'vue-router';
+import Button from '@/components/ui/Button.vue';
+
+const router = useRouter();
+
+const goBack = () => {
+  router.push('/login');
+};
+</script>
+
 <template>
   <div class="min-h-screen flex items-center justify-center bg-gradient-to-br from-orange-100 via-yellow-200 to-red-100 px-4 relative">
     <div class="text-center">
@@ -7,12 +19,7 @@
       <p class="text-gray-600 mb-8">
         Track attendance, manage leaves, and view payslips
       </p>
-      <router-link
-        to="/login"
-        class="px-6 py-3 bg-orange-400 text-white rounded-lg hover:bg-orange-600"
-      >
-        Login
-      </router-link>
+      <Button variant="primary" @click="goBack">Login</Button>
     </div>
   </div>
 </template>
